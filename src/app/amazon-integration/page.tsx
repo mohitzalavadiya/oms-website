@@ -12,13 +12,13 @@ export function generateMetadata(): Metadata {
     description:
       "How SelloOMS integrates with Amazon Selling Partner API (SP-API) for Amazon India Easy Ship workflows, subject to Amazon approvals.",
     alternates: {
-      canonical: "https://sellooms.com/amazon-integration",
+      canonical: "https://www.sellooms.in/amazon-integration",
     },
     openGraph: {
       title: "Amazon Integration — SelloOMS",
       description:
         "Independent seller-authorized Amazon SP-API integration for Amazon India order visibility and planned Easy Ship workflows.",
-      url: "https://sellooms.com/amazon-integration",
+      url: "https://www.sellooms.in/amazon-integration",
       siteName: "SelloOMS",
       type: "website",
     },
@@ -110,7 +110,7 @@ export default function AmazonIntegrationPage() {
 
       <section className="mt-10 flex flex-wrap items-center gap-3">
         <a
-          href="https://app.sellooms.com"
+          href="https://app.sellooms.in"
           className="inline-flex items-center rounded-md bg-[#4F46E5] px-5 py-2.5 text-sm font-medium text-white hover:bg-[#4338CA]"
         >
           Open SelloOMS App

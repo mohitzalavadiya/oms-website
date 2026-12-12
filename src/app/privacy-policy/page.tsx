@@ -6,13 +6,13 @@ export const metadata: Metadata = {
   description:
     "Privacy Policy for SelloOMS, an Order Management System independently developed and operated by Mohit Zalavadiya.",
   alternates: {
-    canonical: "https://sellooms.com/privacy-policy",
+    canonical: "https://www.sellooms.in/privacy-policy",
   },
   openGraph: {
     title: "Privacy Policy — SelloOMS",
     description:
       "How SelloOMS handles account, workspace, order, inventory, and Amazon Selling Partner API information.",
-    url: "https://sellooms.com/privacy-policy",
+    url: "https://www.sellooms.in/privacy-policy",
     siteName: "SelloOMS",
     type: "website",
   },

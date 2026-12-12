@@ -7,7 +7,7 @@ import { MarketingFooter } from "@/components/marketing/MarketingFooter";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sellooms.com"),
+  metadataBase: new URL("https://www.sellooms.in"),
   title: {
     default: "SelloOMS — Manage All E-commerce Orders From One Dashboard",
     template: "%s | SelloOMS",

@@ -20,13 +20,13 @@ export const metadata: Metadata = {
   description:
     "SelloOMS helps Indian multi-channel e-commerce sellers manage orders, inventory, picklists, shipments, returns, quality control, and settlement reconciliation from one dashboard.",
   alternates: {
-    canonical: "https://sellooms.com/",
+    canonical: "https://www.sellooms.in/",
   },
   openGraph: {
     title: "SelloOMS — Manage All E-commerce Orders From One Dashboard",
     description:
       "Unified order, inventory, fulfilment, returns, and settlement operations for Indian e-commerce sellers.",
-    url: "https://sellooms.com/",
+    url: "https://www.sellooms.in/",
     siteName: "SelloOMS",
     type: "website",
   },
@@ -101,7 +101,7 @@ export default function MarketingHomePage() {
                 size="lg"
                 className="bg-[#4F46E5] text-white hover:bg-[#4338CA] focus-visible:ring-2 focus-visible:ring-[#4F46E5]"
               >
-                <a href="https://app.sellooms.com">
+                <a href="https://app.sellooms.in">
                   Open SelloOMS App
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </a>
@@ -212,7 +212,7 @@ export default function MarketingHomePage() {
               </Button>
             )}
             <Button asChild className="bg-[#4F46E5] text-white hover:bg-[#4338CA]">
-              <a href="https://app.sellooms.com">Open SelloOMS App</a>
+              <a href="https://app.sellooms.in">Open SelloOMS App</a>
             </Button>
           </div>
         </div>

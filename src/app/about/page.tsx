@@ -12,13 +12,13 @@ export function generateMetadata(): Metadata {
     description:
       "About SelloOMS, an Order Management System independently developed and operated by Mohit Zalavadiya for Indian e-commerce sellers.",
     alternates: {
-      canonical: "https://sellooms.com/about",
+      canonical: "https://www.sellooms.in/about",
     },
     openGraph: {
       title: "About — SelloOMS",
       description:
         "Learn about SelloOMS, independently developed and operated by Mohit Zalavadiya for independent Indian e-commerce sellers.",
-      url: "https://sellooms.com/about",
+      url: "https://www.sellooms.in/about",
       siteName: "SelloOMS",
       type: "website",
     },
@@ -75,7 +75,7 @@ export default function AboutPage() {
 
       <section className="mt-10 flex flex-wrap items-center gap-3">
         <a
-          href="https://app.sellooms.com"
+          href="https://app.sellooms.in"
           className="inline-flex items-center rounded-md bg-[#4F46E5] px-5 py-2.5 text-sm font-medium text-white hover:bg-[#4338CA]"
         >
           Open SelloOMS App

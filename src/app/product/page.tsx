@@ -14,13 +14,13 @@ export function generateMetadata(): Metadata {
     description:
       "Explore SelloOMS order management, warehouse inventory ledger, picklists, shipments, returns QC, and settlement reconciliation.",
     alternates: {
-      canonical: "https://sellooms.com/product",
+      canonical: "https://www.sellooms.in/product",
     },
     openGraph: {
       title: "Product — SelloOMS",
       description:
         "Order management, warehouse inventory ledger, picklists, shipments, returns QC, and settlement reconciliation for Indian e-commerce sellers.",
-      url: "https://sellooms.com/product",
+      url: "https://www.sellooms.in/product",
       siteName: "SelloOMS",
       type: "website",
     },
@@ -103,7 +103,7 @@ export default function MarketingProductPage() {
         </p>
         <div className="flex flex-wrap gap-3 pt-2">
           <Button asChild className="bg-[#4F46E5] text-white hover:bg-[#4338CA]">
-            <a href="https://app.sellooms.com">
+            <a href="https://app.sellooms.in">
               Open SelloOMS App
               <ArrowRight className="ml-2 h-4 w-4" />
             </a>

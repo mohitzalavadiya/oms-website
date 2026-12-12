@@ -75,7 +75,7 @@ test("/product page defines route-specific Open Graph metadata", () => {
   );
   assert.match(productSrc, /openGraph:\s*\{/);
   assert.match(productSrc, /title:\s*"Product — SelloOMS"/);
-  assert.match(productSrc, /url:\s*"https:\/\/sellooms\.com\/product"/);
+  assert.match(productSrc, /url:\s*"https:\/\/www\.sellooms\.in\/product"/);
   assert.match(productSrc, /siteName:\s*"SelloOMS"/);
   assert.match(productSrc, /type:\s*"website"/);
 });
@@ -87,7 +87,7 @@ test("/about page defines route-specific Open Graph metadata", () => {
   );
   assert.match(aboutSrc, /openGraph:\s*\{/);
   assert.match(aboutSrc, /title:\s*"About — SelloOMS"/);
-  assert.match(aboutSrc, /url:\s*"https:\/\/sellooms\.com\/about"/);
+  assert.match(aboutSrc, /url:\s*"https:\/\/www\.sellooms\.in\/about"/);
   assert.match(aboutSrc, /siteName:\s*"SelloOMS"/);
   assert.match(aboutSrc, /type:\s*"website"/);
 });

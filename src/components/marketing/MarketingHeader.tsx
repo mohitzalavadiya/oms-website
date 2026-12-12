@@ -71,7 +71,7 @@ export function MarketingHeader({ publicationFlags }: MarketingHeaderProps) {
             asChild
             className="bg-[#4F46E5] text-white hover:bg-[#4338CA] focus-visible:ring-2 focus-visible:ring-[#4F46E5]"
           >
-            <a href="https://app.sellooms.com">Seller Login</a>
+            <a href="https://app.sellooms.in">Seller Login</a>
           </Button>
         </div>
 
@@ -107,7 +107,7 @@ export function MarketingHeader({ publicationFlags }: MarketingHeaderProps) {
                 })}
                 <div className="mt-4 border-t border-slate-200 pt-4">
                   <Button asChild className="w-full bg-[#4F46E5] text-white hover:bg-[#4338CA]">
-                    <a href="https://app.sellooms.com">Seller Login</a>
+                    <a href="https://app.sellooms.in">Seller Login</a>
                   </Button>
                 </div>
               </nav>

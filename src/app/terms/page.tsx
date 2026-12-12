@@ -6,13 +6,13 @@ export const metadata: Metadata = {
   description:
     "Terms of Service for SelloOMS, an Order Management System independently developed and operated by Mohit Zalavadiya.",
   alternates: {
-    canonical: "https://sellooms.com/terms",
+    canonical: "https://www.sellooms.in/terms",
   },
   openGraph: {
     title: "Terms of Service — SelloOMS",
     description:
       "Terms of Service governing access to SelloOMS and seller-authorized marketplace workflows.",
-    url: "https://sellooms.com/terms",
+    url: "https://www.sellooms.in/terms",
     siteName: "SelloOMS",
     type: "website",
   },

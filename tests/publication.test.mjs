@@ -3,85 +3,52 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 
-function resolveFlag(envValue, isDevPreview) {
-  if (isDevPreview) {
-    return envValue !== "false";
-  }
-  return envValue === "true";
+function resolveFlag(envValue) {
+  return envValue !== "false";
 }
 
 function readPublicationFlags(env) {
-  const isDevPreview = env.NODE_ENV === "development";
   return {
-    publishProduct: resolveFlag(env.MARKETING_PUBLISH_PRODUCT, isDevPreview),
-    publishAmazonIntegration: resolveFlag(
-      env.MARKETING_PUBLISH_AMAZON_INTEGRATION,
-      isDevPreview,
-    ),
-    publishAbout: resolveFlag(env.MARKETING_PUBLISH_ABOUT, isDevPreview),
+    publishProduct: resolveFlag(env.MARKETING_PUBLISH_PRODUCT),
+    publishAmazonIntegration: resolveFlag(env.MARKETING_PUBLISH_AMAZON_INTEGRATION),
+    publishAbout: resolveFlag(env.MARKETING_PUBLISH_ABOUT),
   };
 }
 
-test("production publication flags default to false when env vars are absent", () => {
+test("publication flags default to true when env vars are absent", () => {
   const flags = readPublicationFlags({ NODE_ENV: "production" });
   assert.deepEqual(flags, {
-    publishProduct: false,
-    publishAmazonIntegration: false,
-    publishAbout: false,
-  });
-});
-
-test("production publication flags fail closed for non-'true' truthy strings", () => {
-  const flags = readPublicationFlags({
-    NODE_ENV: "production",
-    MARKETING_PUBLISH_PRODUCT: "1",
-    MARKETING_PUBLISH_AMAZON_INTEGRATION: "yes",
-    MARKETING_PUBLISH_ABOUT: "TRUE",
-  });
-  assert.deepEqual(flags, {
-    publishProduct: false,
-    publishAmazonIntegration: false,
-    publishAbout: false,
-  });
-});
-
-test("production publication flags enable only when literal 'true' is provided", () => {
-  const flags = readPublicationFlags({
-    NODE_ENV: "production",
-    MARKETING_PUBLISH_PRODUCT: "true",
-    MARKETING_PUBLISH_AMAZON_INTEGRATION: "false",
-    MARKETING_PUBLISH_ABOUT: "true",
-  });
-  assert.deepEqual(flags, {
     publishProduct: true,
-    publishAmazonIntegration: false,
+    publishAmazonIntegration: true,
     publishAbout: true,
   });
 });
 
-test("development preview enables gated pages unless explicitly set to 'false'", () => {
+test("publication flags disable only when literal 'false' is provided", () => {
   const flags = readPublicationFlags({
-    NODE_ENV: "development",
+    NODE_ENV: "production",
+    MARKETING_PUBLISH_PRODUCT: "false",
+    MARKETING_PUBLISH_AMAZON_INTEGRATION: "true",
     MARKETING_PUBLISH_ABOUT: "false",
   });
   assert.deepEqual(flags, {
-    publishProduct: true,
+    publishProduct: false,
     publishAmazonIntegration: true,
     publishAbout: false,
   });
 });
 
-test(".env.example sets all optional publication flags to false", () => {
+test(".env.example sets all approved publication flags to true", () => {
   const envExample = fs.readFileSync(
     path.resolve(process.cwd(), ".env.example"),
     "utf8",
   );
-  assert.match(envExample, /MARKETING_PUBLISH_PRODUCT=false/);
-  assert.match(envExample, /MARKETING_PUBLISH_AMAZON_INTEGRATION=false/);
-  assert.match(envExample, /MARKETING_PUBLISH_ABOUT=false/);
+  assert.match(envExample, /MARKETING_PUBLISH_PRODUCT=true/);
+  assert.match(envExample, /MARKETING_PUBLISH_AMAZON_INTEGRATION=true/);
+  assert.match(envExample, /MARKETING_PUBLISH_ABOUT=true/);
 });
 
-test("source files contain no href='#' placeholders or localhost URLs", () => {
+test("source files contain no href='#' placeholders, localhost URLs, or .com domains", () => {
   const srcDir = path.resolve(process.cwd(), "src");
   const files = [];
   function walk(dir) {
@@ -96,5 +63,6 @@ test("source files contain no href='#' placeholders or localhost URLs", () => {
     const content = fs.readFileSync(file, "utf8");
     assert.doesNotMatch(content, /href=["']#["']/, `Found href="#" in ${file}`);
     assert.doesNotMatch(content, /http:\/\/localhost|127\.0\.0\.1/, `Found localhost in ${file}`);
+    assert.doesNotMatch(content, /sellooms\.com/, `Found sellooms.com in ${file}`);
   }
 });

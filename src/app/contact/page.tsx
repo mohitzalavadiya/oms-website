@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   description:
     "Contact SelloOMS developer and operator Mohit Zalavadiya for product questions, support, or privacy inquiries.",
   alternates: {
-    canonical: "https://sellooms.com/contact",
+    canonical: "https://www.sellooms.in/contact",
   },
   openGraph: {
     title: "Contact — SelloOMS",
     description:
       "Direct contact and support details for SelloOMS, operated by Mohit Zalavadiya.",
-    url: "https://sellooms.com/contact",
+    url: "https://www.sellooms.in/contact",
     siteName: "SelloOMS",
     type: "website",
   },

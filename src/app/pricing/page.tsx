@@ -8,13 +8,13 @@ export const metadata: Metadata = {
   description:
     "SelloOMS pricing information. SelloOMS is currently under development and free for now.",
   alternates: {
-    canonical: "https://sellooms.com/pricing",
+    canonical: "https://www.sellooms.in/pricing",
   },
   openGraph: {
     title: "Pricing — SelloOMS",
     description:
       "SelloOMS is currently free while under active development for Indian e-commerce sellers.",
-    url: "https://sellooms.com/pricing",
+    url: "https://www.sellooms.in/pricing",
     siteName: "SelloOMS",
     type: "website",
   },
@@ -76,7 +76,7 @@ export default function PricingPage() {
 
         <div className="mt-6 flex flex-wrap gap-3">
           <Button asChild className="bg-[#4F46E5] text-white hover:bg-[#4338CA]">
-            <a href="https://app.sellooms.com">Open SelloOMS App</a>
+            <a href="https://app.sellooms.in">Open SelloOMS App</a>
           </Button>
           <Button asChild variant="outline">
             <Link href="/contact">Contact Support</Link>
