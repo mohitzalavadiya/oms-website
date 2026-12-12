@@ -6,21 +6,21 @@
 
 | Requirement | Status | Notes / Action |
 |---|---|---|
-| Independently hosted & maintained | **Implemented (Local)** / Awaiting deployment | Standalone Next.js app ready for Vercel (`sellooms.com`). |
+| Independently hosted & maintained | **Implemented (Local)** / Awaiting deployment | Standalone Next.js app ready for Vercel (`www.sellooms.in`). |
 | Accessible without login | **Implemented & Tested** | All 8 routes require no authentication. |
 | No "under construction" pages | **Implemented** | All 8 pages have complete, accurate content. |
 | Clear functionality & pricing (Free) | **Implemented** | `/product` and `/pricing` clearly state capabilities and Free status. |
 | Developer identity & logo match profile | **Implemented (Verify Profile)** | Displays SelloOMS + **Mohit Zalavadiya** consistently. |
 | Direct contact mechanism | **Implemented** | `/contact` provides `mailto:mhzalavadiya1504@gmail.com`. |
 | Comprehensive Privacy Policy & Terms | **Implemented (Needs Legal Review)** | `/privacy-policy` and `/terms` drafted honestly; legal review recommended before commercial launch. |
-| Valid HTTPS & SSL certificate | **Awaiting Domain & Deployment** | Requires live Vercel deployment on `sellooms.com`. |
+| Valid HTTPS & SSL certificate | **Awaiting Domain & Deployment** | Requires live Vercel deployment on `www.sellooms.in`. |
 | Appstore listing & Amazon review | **Awaiting Amazon Review** | Separate Selling Partner Appstore submission required. |
 
 ## Part B — Security Compliance Matrix (Including Aug 25, 2026 Policy Updates)
 
 | Control | Requirement | Current Evidence | Status | Scope | Owner & Evidence to Collect |
 |---|---|---|---|---|---|
-| **WAF & Network Protection** | WAF on internet-facing endpoints (Aug 25, 2026); firewalls/ACLs | None in repo | **Planned / External** | Infrastructure (Vercel) | Mohit Zalavadiya — Configure Vercel Firewall/WAF on `sellooms.com` & `app.sellooms.com`; verify plan supports required rules; export config screenshots. |
+| **WAF & Network Protection** | WAF on internet-facing endpoints (Aug 25, 2026); firewalls/ACLs | None in repo | **Planned / External** | Infrastructure (Vercel) | Mohit Zalavadiya — Configure Vercel Firewall/WAF on `www.sellooms.in` & `app.sellooms.in`; verify plan supports required rules; export config screenshots. |
 | **Device & Endpoint Protection** | Anti-malware updated monthly; 15-min screen lock; 10-attempt lockout (Aug 25, 2026) | Not in repo | **Missing (Process)** | Operational (Dev Device) | Mohit Zalavadiya — Enable Windows Defender, BitLocker, 15-min lock, 10-attempt lockout; keep screenshot log. |
 | **Unique User Access & MFA** | Unique IDs; MFA on all cloud/code/DB accounts | Solo developer | **Planned / External** | Infrastructure | Mohit Zalavadiya — Enforce MFA on GitHub, Vercel, Supabase, Gmail, Seller Central; save MFA screenshots. |
 | **Credential Encryption at Rest** | Encrypt LWA secrets & refresh tokens; no hardcoded secrets | `oms` `credential-vault.ts` (`AES-256-GCM`) | **Implemented (Local OMS)** | OMS Application | Mohit Zalavadiya — Store master keys in Vercel/host secret manager; document key rotation; external KMS (`v2`) planned. |

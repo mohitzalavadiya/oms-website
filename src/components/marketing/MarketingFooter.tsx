@@ -69,7 +69,7 @@ export function MarketingFooter({ publicationFlags }: MarketingFooterProps) {
                 </Link>
               ))}
               <a
-                href="https://app.sellooms.in"
+                href="https://app.sellooms.in/login"
                 className="text-sm font-medium text-[#4F46E5] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4F46E5]"
               >
                 Seller Login

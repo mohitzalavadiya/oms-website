@@ -39,10 +39,11 @@ export default function PrivacyPolicyPage() {
           <h2 className="text-lg font-semibold text-[#0F172A]">1. Introduction and Scope</h2>
           <p>
             This Privacy Policy describes how <strong>SelloOMS</strong> collects, uses, stores,
-            and protects information across the SelloOMS public marketing website and the
-            SelloOMS Order Management System (OMS) application. SelloOMS is currently under
-            development and running locally; there are no live production seller accounts at
-            this time.
+            and protects information across the SelloOMS public marketing website (
+            <code>www.sellooms.in</code>) and the SelloOMS Order Management System (OMS)
+            application (<code>app.sellooms.in</code>). Both applications are deployed on Vercel
+            for pre-launch testing and evaluation; commercial launch and Amazon SP-API
+            production approvals remain pending.
           </p>
         </section>
 
@@ -69,12 +70,11 @@ export default function PrivacyPolicyPage() {
               <strong>Marketing Website:</strong> The public marketing website does not require
               login, does not set tracking cookies, and does not run third-party analytics
               scripts. If you email us directly, we receive your email address and message
-              content. When the website or application is hosted, infrastructure providers
-              may automatically process technical information through standard server or edge
-              logs—potentially including IP addresses, browser or device information, request
-              timestamps, and diagnostic information. Because production deployment is pending,
-              these logs are not currently collected by a live production deployment, and
-              actual provider logging practices will be confirmed before launch.
+              content. When you visit the hosted website or application, infrastructure
+              providers may automatically process technical information through standard server
+              or edge logs—potentially including IP addresses, browser or device information,
+              request timestamps, and diagnostic information. Actual provider log-retention
+              practices will be confirmed prior to commercial launch.
             </li>
             <li>
               <strong>Account &amp; Workspace Information (OMS App):</strong> Seller account
@@ -129,7 +129,7 @@ export default function PrivacyPolicyPage() {
             6. Storage, Encryption &amp; Access Controls
           </h2>
           <p>
-            In the current local OMS codebase, marketplace OAuth refresh tokens are encrypted
+            In the OMS application codebase, marketplace OAuth refresh tokens are encrypted
             using AES-256-GCM authenticated encryption with additional authenticated data (AAD)
             binding, OAuth state parameters are HMAC-SHA256 signed with short expiration
             windows, workspace queries are scoped to the authenticated seller&apos;s workspace,
@@ -137,25 +137,23 @@ export default function PrivacyPolicyPage() {
             connection strings.
           </p>
           <p className="text-slate-600">
-            <strong>Important Development Disclosure:</strong> An external Key Management
-            Service (KMS), production Web Application Firewall (WAF), and production backup
-            encryption/restore procedures are not yet active or verified in a live production
-            environment.
+            <strong>Important Pre-Launch Disclosure:</strong> An external Key Management
+            Service (KMS), custom application WAF rules, and production backup
+            encryption/restore verification procedures are not yet independently verified.
           </p>
         </section>
 
         <section className="space-y-2">
           <h2 className="text-lg font-semibold text-[#0F172A]">
-            7. Third-Party Service Providers (Planned)
+            7. Third-Party Service Providers
           </h2>
           <p>
-            <strong>Vercel</strong> (application hosting and planned Firewall/WAF) and{" "}
-            <strong>Supabase</strong> (planned database and authentication provider) have been
-            selected as the planned infrastructure providers for SelloOMS. Production
-            deployment is pending, so these providers do not currently process live production
-            seller data for SelloOMS. Final hosting regions, applicable services, and
-            data-processing arrangements will be verified and updated in this policy prior to
-            public launch.
+            <strong>Vercel</strong> (application hosting) and <strong>Supabase</strong>{" "}
+            (database and authentication provider for the OMS application) are used as the
+            infrastructure providers for SelloOMS. The marketing website itself does not use
+            Supabase. Final hosting regions, applicable services, and data-processing
+            arrangements will be verified and documented in this policy prior to commercial
+            launch.
           </p>
         </section>
 

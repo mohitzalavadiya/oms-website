@@ -65,8 +65,8 @@ const AVAILABLE_MODULES = [
 ] as const;
 
 const AWAITING_APPROVAL_OR_CONFIG = [
-  "Amazon India SP-API OAuth seller authorization and non-PII order synchronization (implemented in local codebase; awaiting external Amazon application approval and production deployment).",
-  "Production hosting, domain, and database infrastructure (Vercel and Supabase selected; not yet provisioned or live).",
+  "Amazon India SP-API OAuth seller authorization and non-PII order synchronization (implemented in the OMS codebase; awaiting external Amazon application approval).",
+  "Vercel Firewall/WAF rules, external KMS, and independent security verification (hosting deployed on Vercel with Supabase for the OMS backend; hardening checks ongoing).",
 ] as const;
 
 const PLANNED_FEATURES = [
@@ -97,9 +97,10 @@ export default function MarketingProductPage() {
           Built for Day-to-Day Indian E-commerce Operations
         </h1>
         <p className="max-w-3xl text-base leading-relaxed text-slate-600">
-          SelloOMS is under active development and currently runs locally. It focuses on accurate
-          order, inventory, fulfilment, returns, and settlement workflows for single-owner seller
-          workspaces—without claiming production readiness where external approvals are still pending.
+          SelloOMS is deployed on Vercel for pre-launch evaluation while active development
+          and external approvals continue. It focuses on accurate order, inventory, fulfilment,
+          returns, and settlement workflows for single-owner seller workspaces—without claiming
+          marketplace approvals that remain pending.
         </p>
         <div className="flex flex-wrap gap-3 pt-2">
           <Button asChild className="bg-[#4F46E5] text-white hover:bg-[#4338CA]">
@@ -121,7 +122,7 @@ export default function MarketingProductPage() {
 
       <section className="space-y-4">
         <h2 className="text-xl font-bold text-[#0F172A]">
-          Available in the Current Implementation (Local Development)
+          Available in the Current Implementation
         </h2>
         <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
           {AVAILABLE_MODULES.map((mod) => (

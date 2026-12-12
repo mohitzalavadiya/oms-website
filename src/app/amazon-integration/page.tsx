@@ -70,7 +70,7 @@ export default function AmazonIntegrationPage() {
           <ul className="mt-4 space-y-2 text-sm text-slate-700">
             <li>• Independent seller-initiated OAuth authorization</li>
             <li>• Non-PII order synchronization (proceeds, fulfillment, and payment data)</li>
-            <li>• Encrypted token storage and workspace-scoped data isolation in the OMS codebase (production deployment pending)</li>
+            <li>• Encrypted token storage and workspace-scoped data isolation in the OMS codebase (Amazon production approval pending)</li>
             <li>• Production access and Selling Partner Appstore listing remain subject to Amazon approvals</li>
           </ul>
         </div>
